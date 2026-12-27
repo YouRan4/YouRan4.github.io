@@ -1,0 +1,49 @@
+---
+title: "WinKit v2.0.0 发布：全面迁移 Material Design 3 与多项新功能"
+description: "WinKit（原 OptiWin）是一款轻量、现代、遵循 Material Design 3 规范的 Windows 10 / 11 系统调优与管理工具箱。采用 Go + Wails 后端与 Vue 3 + @material/web 前端技术栈，支持 Material You 动态主题色、全局命令面板及丰富的系统调优功能。"
+date: 2026-12-28
+tags: ["windows", "optimization", "release", "utility"]
+draft: false
+---
+
+import Callout from '@/components/Callout.astro'
+
+## 项目简介
+
+**WinKit**（原 OptiWin）是一款轻量、现代的 Windows 10 / 11 系统调优与管理工具箱，采用 **Go + Wails v2** 后端与 **Vue 3 + `@material/web`（Material Design 3）** 前端技术栈，按需内联 Material Symbols Rounded 矢量图标，支持自动跟随系统明暗主题、**Material You 动态主题色切换**以及 `Ctrl + K` 全局英文命令面板。
+
+## 下载地址
+
+**下载 WinKit v2.0.0**
+
+- **下载链接**: [下载 WinKit-v2.0.0.exe](/asset/WinKit-v2.0.0.exe)
+- **GitHub Releases**: [前往 GitHub Releases 下载](https://github.com/YouRan4/WinKit/releases)
+
+## 界面预览
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
+  <img src="/asset/winkit-screenshots/home.png" alt="首页" class="rounded-lg border shadow-sm hover:shadow-md transition-shadow" />
+  <img src="/asset/winkit-screenshots/security.png" alt="安全" class="rounded-lg border shadow-sm hover:shadow-md transition-shadow" />
+  <img src="/asset/winkit-screenshots/performance.png" alt="性能" class="rounded-lg border shadow-sm hover:shadow-md transition-shadow" />
+  <img src="/asset/winkit-screenshots/personalization.png" alt="个性化" class="rounded-lg border shadow-sm hover:shadow-md transition-shadow" />
+  <img src="/asset/winkit-screenshots/tools.png" alt="实用工具" class="rounded-lg border shadow-sm hover:shadow-md transition-shadow" />
+  <img src="/asset/winkit-screenshots/update.png" alt="更新" class="rounded-lg border shadow-sm hover:shadow-md transition-shadow" />
+</div>
+
+## 主要功能
+
+- **安全与隐私**：Windows Defender 实时保护控制、UAC 与提权不变暗、VBS / 内存完整性、系统遥测拦截、禁用 Windows Copilot 与 Recall、IFEO 镜像劫持管理。
+- **性能与游戏**：卓越性能计划、C-State、Superfetch、内存压缩、禁用 UWP 后台应用、硬件加速 GPU 计划（HAGS）、清理系统临时文件、关闭鼠标加速度（立即生效）、禁用粘滞键弹窗、长路径支持、禁用电源节流、AMD ULPS 实验性开关（仅 A 卡显示）。
+- **个性化**：经典右键菜单、旧版任务管理器、禁用开始菜单 Bing 网页搜索、显示文件扩展名与隐藏文件、默认打开「此电脑」、桌面显示「此电脑」、隐藏侧边栏 OneDrive、关闭锁屏与广告、任务栏居左与精简、禁止静默安装推广应用。
+- **实用工具**：休眠与快速启动、经典照片查看器、Edge 卸载/安装、WebView2 管理、2×2 启动选项面板（安全模式 / 网络安全模式 / 正常模式 / UEFI BIOS）、刷新 DNS / 重置 Winsock / 重建图标缓存 / UTC 硬件时钟及 6 个系统快捷入口。
+- **Windows 更新与 Appx 管理**：暂停更新、关闭传递优化（P2P 上传）、禁止登录状态下自动重启、切换 Insider 通道；Appx 应用管理自动过滤底层框架并支持关键词搜索自动展开。
+
+## 相关链接
+
+- **GitHub 仓库**: [YouRan4/WinKit](https://github.com/YouRan4/WinKit)
+- **提交问题**: [GitHub Issues](https://github.com/YouRan4/WinKit/issues)
+- **开源协议**: [MITNC-1.0](https://github.com/the-shop/mitnc)
+
+---
+
+*WinKit - 现代、轻量的 Windows 系统调优工具箱*
